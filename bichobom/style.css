@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #FDF8F5; /* Creme pastel */
+    color: #5A5353;
+    margin: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #D47A9E; /* Rosa pastel escuro para leitura */
+}
+
+.subtitulo, .rodape {
+    color: #8C8282;
+}
+
+.formulario {
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    border: 2px solid #F8C8DC; /* Borda rosa pastel */
+    box-shadow: 0 4px 15px rgba(248, 200, 220, 0.3);
+}
+
+label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+    color: #5A5353;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+input, select {
+    background: #FAF5F8;
+    color: #5A5353;
+    border: 1px solid #E2C6D5;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #F8C8DC;
+    background: #FFFFFF;
+}
+
+button {
+    margin-top: 20px;
+    background: #C1E1C1; /* Verde menta pastel */
+    color: #3D5A45;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #A8D5A8;
+}
+
+/* Tabela styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 10px 5px;
+    border-bottom: 1px solid #F0E4E8;
+    text-align: left;
+}
+
+th {
+    color: #D47A9E;
+    background-color: #FFF5F8;
+}
+
+a {
+    color: #C96A8E;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.botao {
+    display: block;
+    margin-top: 20px;
+    padding: 12px;
+    background: #F8C8DC; /* Rosa pastel */
+    color: #5E3545;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.botao:hover {
+    background: #F4B0CD;
+    text-decoration: none;
+}
